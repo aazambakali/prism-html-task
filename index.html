@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vreta Class – Learn, Grow, and Achieve with Expert-Led Courses</title>
+    <meta name="description" content="Join Vreta Class to access expert-led online courses, interactive lessons, and real-time learning. Learn at your own pace and upgrade your skills today!">
+    <meta name="keywords" content="Vreta Class, online classes, virtual learning, e-learning, skill development, expert courses, education platform, live sessions, online coaching">
+    <meta name="author" content="Vreta Class">
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+    <div class="d-none">
+        <!-- SVG Sprite -->
+        <svg width="0" height="0">
+            <symbol fill="#e3e3e3" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" id="menu-icon">
+                <path fill-rule="evenodd" clip-rule="evenodd"  d="M120-240v-66.67h480V-240H120Zm0-206.67v-66.66h720v66.66H120Zm0-206.66V-720h720v66.67H120Z" fill="#0F001A"/>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" id="instagram">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M8.00067 0C5.828 0 5.55533 0.00941568 4.702 0.0479043C3.85033 0.0865581 3.269 0.220195 2.76033 0.416272C2.23417 0.618792 1.78783 0.889699 1.34317 1.33058C0.898167 1.7713 0.624833 2.21367 0.419833 2.73501C0.2215 3.23932 0.0865 3.81566 0.0481667 4.65944C0.01 5.5052 0 5.77561 0 7.92899C0 10.0824 0.00966667 10.3518 0.0483333 11.1975C0.0875 12.0417 0.222333 12.6178 0.42 13.122C0.6245 13.6435 0.897833 14.0858 1.34267 14.5266C1.78717 14.9676 2.2335 15.2392 2.75933 15.4417C3.26833 15.6378 3.84983 15.7714 4.70133 15.8101C5.55467 15.8486 5.82717 15.858 7.99967 15.858C10.1725 15.858 10.4443 15.8486 11.2977 15.8101C12.1493 15.7714 12.7313 15.6378 13.2403 15.4417C13.7663 15.2392 14.212 14.9676 14.6565 14.5266C15.1015 14.0858 15.3748 13.6435 15.5798 13.1221C15.7765 12.6178 15.9115 12.0415 15.9515 11.1977C15.9898 10.352 15.9998 10.0824 15.9998 7.92899C15.9998 5.77561 15.9898 5.50536 15.9515 4.6596C15.9115 3.8155 15.7765 3.23932 15.5798 2.73517C15.3748 2.21367 15.1015 1.7713 14.6565 1.33058C14.2115 0.889534 13.7665 0.618626 13.2398 0.416272C12.7298 0.220195 12.1482 0.0865581 11.2965 0.0479043C10.4432 0.00941568 10.1715 0 7.99817 0H8.00067ZM7.28329 1.42892C7.49629 1.42859 7.73396 1.42892 8.00096 1.42892C10.137 1.42892 10.3901 1.43652 11.2336 1.47451C12.0136 1.50986 12.437 1.63904 12.719 1.74757C13.0923 1.89128 13.3585 2.06308 13.6383 2.34059C13.9183 2.61811 14.0916 2.88241 14.237 3.25243C14.3465 3.53159 14.477 3.95117 14.5125 4.72424C14.5508 5.56009 14.5591 5.81118 14.5591 7.92722C14.5591 10.0433 14.5508 10.2944 14.5125 11.1302C14.4768 11.9033 14.3465 12.3229 14.237 12.602C14.092 12.972 13.9183 13.2355 13.6383 13.5129C13.3583 13.7904 13.0925 13.9622 12.719 14.1059C12.4373 14.2149 12.0136 14.3438 11.2336 14.3791C10.3903 14.4171 10.137 14.4254 8.00096 14.4254C5.86479 14.4254 5.61163 14.4171 4.76829 14.3791C3.98829 14.3434 3.56496 14.2143 3.28279 14.1057C2.90946 13.962 2.64279 13.7902 2.36279 13.5127C2.08279 13.2352 1.90946 12.9715 1.76413 12.6014C1.65463 12.3222 1.52413 11.9026 1.48863 11.1295C1.45029 10.2937 1.44263 10.0426 1.44263 7.92524C1.44263 5.80787 1.45029 5.55811 1.48863 4.72226C1.52429 3.94919 1.65463 3.52961 1.76413 3.25011C1.90913 2.88009 2.08279 2.61579 2.36279 2.33828C2.64279 2.06076 2.90946 1.88897 3.28279 1.74493C3.56479 1.6359 3.98829 1.50706 4.76829 1.47154C5.50629 1.4385 5.79229 1.42859 7.28329 1.42694V1.42892ZM12.271 2.74543C11.741 2.74543 11.311 3.17112 11.311 3.69658C11.311 4.22187 11.741 4.64806 12.271 4.64806C12.801 4.64806 13.231 4.22187 13.231 3.69658C13.231 3.17128 12.801 2.7451 12.271 2.7451V2.74543ZM8.00067 3.85724C5.73183 3.85724 3.89233 5.68042 3.89233 7.92911C3.89233 10.1778 5.73183 12.0002 8.00067 12.0002C10.2695 12.0002 12.1083 10.1778 12.1083 7.92911C12.1083 5.68042 10.2693 3.85724 8.0005 3.85724H8.00067ZM8.00065 5.28618C9.47332 5.28618 10.6673 6.46941 10.6673 7.92917C10.6673 9.38877 9.47332 10.5722 8.00065 10.5722C6.52782 10.5722 5.33398 9.38877 5.33398 7.92917C5.33398 6.46941 6.52782 5.28618 8.00065 5.28618V5.28618Z" fill="#0F001A"></path>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 16" id="facebook">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M4.96429 15.858V7.92806H7.1729L7.46558 5.19537H4.96429L4.96804 3.82763C4.96804 3.1149 5.03636 2.733 6.06922 2.733H7.44995V0H5.24103C2.58776 0 1.65388 1.32565 1.65388 3.55498V5.19568H0V7.92837H1.65388V15.858H4.96429Z" fill="#0F001A"></path>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 23 16" id="youtube">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M21.7957 2.47627C21.5397 1.50152 20.7853 0.733943 19.8275 0.473437C18.0916 0 11.1304 0 11.1304 0C11.1304 0 4.16923 0 2.43327 0.473437C1.47542 0.733943 0.721075 1.50152 0.465075 2.47627C0 4.2429 0 7.92899 0 7.92899C0 7.92899 0 11.6149 0.465075 13.3817C0.721075 14.3565 1.47542 15.124 2.43327 15.3847C4.16923 15.858 11.1304 15.858 11.1304 15.858C11.1304 15.858 18.0916 15.858 19.8275 15.3847C20.7853 15.124 21.5397 14.3565 21.7957 13.3817C22.2609 11.6149 22.2609 7.92899 22.2609 7.92899C22.2609 7.92899 22.2609 4.2429 21.7957 2.47627" fill="#0F001A"></path>
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M9.0437 11.7209V4.82617L14.6089 8.27369L9.0437 11.7209Z" fill="white"></path>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 16" id="twitter">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M9.93421 4.21847L9.97617 4.90437L9.27669 4.82038C6.73059 4.49843 4.50625 3.40659 2.61765 1.57285L1.69434 0.662977L1.45652 1.33488C0.952891 2.83267 1.27465 4.41444 2.32387 5.47829C2.88345 6.06621 2.75755 6.1502 1.79227 5.80024C1.45652 5.68826 1.16273 5.60427 1.13476 5.64627C1.03683 5.74425 1.37258 7.01807 1.63838 7.522C2.00211 8.2219 2.74356 8.9078 3.55495 9.31374L4.24044 9.6357L3.42905 9.6497C2.64563 9.6497 2.61765 9.66369 2.70159 9.95765C2.98138 10.8675 4.08656 11.8334 5.31764 12.2533L6.185 12.5473L5.42956 12.9952C4.31039 13.6391 2.99537 14.0031 1.68035 14.0311C1.05082 14.0451 0.533203 14.1011 0.533203 14.1431C0.533203 14.283 2.23993 15.0669 3.23319 15.3749C6.21298 16.2848 9.75234 15.8928 12.4104 14.339C14.299 13.2332 16.1876 11.0355 17.0689 8.9078C17.5445 7.77396 18.0202 5.70226 18.0202 4.7084C18.0202 4.06449 18.0622 3.9805 18.8456 3.21061C19.3072 2.76268 19.7409 2.27275 19.8248 2.13277C19.9647 1.86681 19.9508 1.86681 19.2373 2.10477C18.0482 2.52471 17.8803 2.46872 18.4679 1.83881C18.9015 1.39087 19.4191 0.578989 19.4191 0.341023C19.4191 0.299029 19.2093 0.369019 18.9715 0.495001C18.7197 0.634981 18.1601 0.844951 17.7404 0.970933L16.985 1.2089L16.2995 0.746965C15.9217 0.495001 15.3901 0.215041 15.1104 0.131053C14.3969 -0.0649192 13.3057 -0.0369232 12.6622 0.187045C10.9135 0.816955 9.8083 2.44072 9.93421 4.21847Z" fill="#0F001A"></path>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 39 21" id="down-arrow">
+            <path d="M2.77832 3.56299L19.4069 17.476L36.0355 3.56299" stroke="black" stroke-opacity="0.6" stroke-width="5.19643" stroke-linecap="round" stroke-linejoin="round"></path>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 37" id="coma">
+            <path d="M25.635 36.4823L32.5299 11.4101L34.8282 20.8122C31.8334 20.8122 29.3959 19.9416 27.5155 18.2005C25.635 16.4594 24.6948 14.0567 24.6948 10.9923C24.6948 7.99755 25.6699 5.55997 27.6199 3.67956C29.5003 1.86879 31.8683 0.96341 34.7237 0.96341C37.6488 0.96341 40.0864 1.86879 42.0364 3.67956C43.9168 5.55997 44.857 7.99755 44.857 10.9923C44.857 11.8977 44.7874 12.7682 44.6481 13.604C44.5088 14.5093 44.2302 15.554 43.8124 16.738C43.3945 17.9219 42.8025 19.489 42.0364 21.439L35.9773 36.4823L25.635 36.4823ZM0.980751 36.4823L7.8756 11.4101L10.1739 20.8122C7.17915 20.8122 4.74158 19.9416 2.86116 18.2005C0.980751 16.4594 0.0405441 14.0567 0.0405441 10.9923C0.0405441 7.99755 1.01557 5.55997 2.96563 3.67956C4.84604 1.86879 7.21397 0.96341 10.0694 0.96341C12.9945 0.96341 15.4321 1.86879 17.3821 3.67956C19.2625 5.55997 20.2027 7.99755 20.2027 10.9923C20.2027 11.8977 20.1331 12.7682 19.9938 13.604C19.8545 14.5093 19.5759 15.554 19.1581 16.738C18.7402 17.9219 18.1482 19.489 17.3821 21.439L11.323 36.4823L0.980751 36.4823Z" fill="#5DB168"></path>
+            </symbol>
+            
+            <symbol xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000" id="close-icon"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19 19" id="add">
+                <path d="M9.17206 0.944476C9.3119 0.351841 10.1553 0.351842 10.2952 0.944477L11.7447 7.08731C11.7949 7.30005 11.961 7.46616 12.1738 7.51636L18.3166 8.96588C18.9092 9.10573 18.9092 9.94917 18.3166 10.089L12.1738 11.5385C11.961 11.5887 11.7949 11.7548 11.7447 11.9676L10.2952 18.1104C10.1553 18.7031 9.3119 18.7031 9.17206 18.1104L7.72254 11.9676C7.67233 11.7548 7.50623 11.5887 7.29348 11.5385L1.15065 10.089C0.558017 9.94917 0.558018 9.10573 1.15065 8.96588L7.29348 7.51636C7.50623 7.46616 7.67233 7.30005 7.72254 7.08731L9.17206 0.944476Z" fill="white"></path>
+            </symbol>   
+            <symbol  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 19" id="cookie-icon">
+            <path d="M18.8164 8.0952C18.6512 7.96323 18.4583 7.87017 18.2522 7.82293C18.0461 7.77569 17.832 7.77548 17.6257 7.82232C17.317 7.89204 16.9967 7.89184 16.6881 7.82174C16.3795 7.75164 16.0904 7.61342 15.8422 7.41718C15.5939 7.22095 15.3926 6.97168 15.2531 6.68762C15.1136 6.40355 15.0394 6.09189 15.0359 5.77544C15.0343 5.40356 14.8858 5.0474 14.6228 4.78443C14.3599 4.52146 14.0037 4.37296 13.6319 4.37123C13.3154 4.36778 13.0037 4.29359 12.7197 4.15411C12.4356 4.01462 12.1863 3.81337 11.99 3.56508C11.7938 3.3168 11.6556 3.02776 11.5855 2.71915C11.5154 2.41053 11.5152 2.09015 11.5849 1.78145C11.6313 1.57474 11.6306 1.36027 11.5831 1.15384C11.5355 0.947413 11.4423 0.754278 11.3102 0.58866C11.1781 0.423041 11.0106 0.289158 10.8199 0.196867C10.6292 0.104577 10.4203 0.0562295 10.2084 0.0553864C10.1892 0.0552979 10.1704 0.0552139 10.1512 0.0552139C8.32941 0.0555399 6.54875 0.596775 5.03493 1.61031C3.52112 2.62384 2.34232 4.06403 1.64798 5.7483C0.953634 7.43257 0.775013 9.28508 1.13476 11.071C1.4945 12.8569 2.37641 14.4958 3.66869 15.7799C4.96096 17.064 6.60541 17.9355 8.39357 18.2839C10.1817 18.6323 12.0331 18.4419 13.7129 17.7369C15.3927 17.0318 16.8254 15.8439 17.8293 14.3237C18.8332 12.8035 19.3631 11.0194 19.3519 9.19768V9.19759C19.3511 8.98543 19.3026 8.77616 19.2099 8.58532C19.1172 8.39448 18.9827 8.22696 18.8164 8.0952ZM5.5106 6.73444C5.65904 6.586 5.84818 6.4849 6.05408 6.44395C6.25998 6.40299 6.47341 6.42401 6.66736 6.50435C6.86132 6.58469 7.02709 6.72074 7.14373 6.89529C7.26036 7.06985 7.32262 7.27507 7.32262 7.48501C7.32262 7.69494 7.26036 7.90017 7.14373 8.07472C7.02709 8.24928 6.86132 8.38533 6.66736 8.46567C6.47341 8.54601 6.25998 8.56703 6.05408 8.52607C5.84818 8.48511 5.65904 8.38402 5.5106 8.23557C5.31155 8.0365 5.19972 7.76652 5.19972 7.48501C5.19972 7.2035 5.31155 6.93351 5.5106 6.73444V6.73444ZM7.71936 13.189C7.57091 13.3374 7.38177 13.4385 7.17587 13.4795C6.96997 13.5205 6.75655 13.4994 6.56259 13.4191C6.36863 13.3388 6.20286 13.2027 6.08622 13.0281C5.96959 12.8536 5.90733 12.6484 5.90733 12.4384C5.90733 12.2285 5.96959 12.0233 6.08622 11.8487C6.20286 11.6742 6.36863 11.5381 6.56259 11.4578C6.75655 11.3774 6.96997 11.3564 7.17587 11.3974C7.38177 11.4383 7.57091 11.5394 7.71936 11.6879C7.91841 11.8869 8.03023 12.1569 8.03023 12.4384C8.03023 12.7199 7.91841 12.9899 7.71936 13.189V13.189ZM10.1102 9.65084C9.96176 9.50239 9.86066 9.31325 9.81971 9.10735C9.77875 8.90145 9.79977 8.68803 9.88011 8.49407C9.96045 8.30011 10.0965 8.13434 10.2711 8.0177C10.4456 7.90107 10.6508 7.83881 10.8608 7.83881C11.0707 7.83881 11.2759 7.90107 11.4505 8.0177C11.625 8.13434 11.7611 8.30011 11.8414 8.49407C11.9218 8.68803 11.9428 8.90145 11.9018 9.10735C11.8609 9.31325 11.7598 9.50239 11.6113 9.65084C11.4123 9.8499 11.1423 9.96173 10.8608 9.96173C10.5793 9.96173 10.3093 9.8499 10.1102 9.65084V9.65084ZM13.3804 13.8966C13.232 14.0451 13.0428 14.1462 12.8369 14.1871C12.631 14.2281 12.4176 14.2071 12.2236 14.1267C12.0297 14.0464 11.8639 13.9103 11.7473 13.7358C11.6306 13.5612 11.5684 13.356 11.5684 13.1461C11.5684 12.9361 11.6306 12.7309 11.7473 12.5564C11.8639 12.3818 12.0297 12.2457 12.2236 12.1654C12.4176 12.0851 12.631 12.064 12.8369 12.105C13.0428 12.146 13.232 12.2471 13.3804 12.3955C13.5795 12.5946 13.6913 12.8646 13.6913 13.1461C13.6913 13.4276 13.5795 13.6976 13.3804 13.8966V13.8966Z" fill="#495340"></path>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="github-icon">
+            <g clip-path="url(#clip0_1_310)">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 0C5.3724 0 0 5.3808 0 12.0204C0 17.3304 3.438 21.8364 8.2068 23.4252C8.8068 23.5356 9.0252 23.1648 9.0252 22.8456C9.0252 22.5612 9.0156 21.804 9.0096 20.802C5.6712 21.528 4.9668 19.1904 4.9668 19.1904C4.422 17.8008 3.6348 17.4312 3.6348 17.4312C2.5452 16.6872 3.7176 16.7016 3.7176 16.7016C4.9212 16.7856 5.5548 17.94 5.5548 17.94C6.6252 19.776 8.364 19.2456 9.0468 18.9384C9.1572 18.162 9.4668 17.6328 9.81 17.3328C7.146 17.0292 4.344 15.9972 4.344 11.3916C4.344 10.08 4.812 9.006 5.5788 8.166C5.4552 7.8624 5.0436 6.6396 5.6964 4.986C5.6964 4.986 6.7044 4.662 8.9964 6.2172C9.97532 5.95022 10.9853 5.81423 12 5.8128C13.02 5.8176 14.046 5.9508 15.0048 6.2172C17.2956 4.662 18.3012 4.9848 18.3012 4.9848C18.9564 6.6396 18.5436 7.8624 18.4212 8.166C19.1892 9.006 19.6548 10.08 19.6548 11.3916C19.6548 16.0092 16.848 17.0256 14.1756 17.3232C14.6064 17.694 14.9892 18.4272 14.9892 19.5492C14.9892 21.1548 14.9748 22.452 14.9748 22.8456C14.9748 23.1672 15.1908 23.5416 15.8004 23.424C18.19 22.6225 20.2672 21.0904 21.7386 19.0441C23.2099 16.9977 24.001 14.5408 24 12.0204C24 5.3808 18.6264 0 12 0Z" fill="#98A2B3"></path>
+            </g>
+            <defs>
+                <clipPath id="clip0_1_310">
+                <rect width="24" height="24" fill="white"></rect>
+                </clipPath>
+            </defs>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="dribble-icon">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 0C5.37527 0 0 5.37527 0 12C0 18.6248 5.37527 24 12 24C18.6117 24 24 18.6248 24 12C24 5.37527 18.6117 0 12 0ZM19.9262 5.53145C21.3579 7.27549 22.217 9.50107 22.243 11.9089C21.9046 11.8438 18.5206 11.154 15.1106 11.5835C15.0325 11.4143 14.9675 11.2321 14.8894 11.0499C14.6811 10.5554 14.4469 10.0477 14.2126 9.56617C17.9869 8.0304 19.705 5.81779 19.9262 5.53145ZM12 1.77007C14.603 1.77007 16.9848 2.74621 18.7939 4.34708C18.6117 4.60738 17.0629 6.67679 13.4186 8.04337C11.7397 4.95878 9.87855 2.43384 9.5922 2.04338C10.3601 1.86117 11.1671 1.77007 12 1.77007ZM7.63995 2.73319C7.91325 3.09761 9.73538 5.63558 11.4404 8.65508C6.65076 9.9306 2.42083 9.90458 1.96529 9.90458C2.62906 6.72885 4.77657 4.08676 7.63995 2.73319ZM1.74404 12.0131C1.74404 11.9089 1.74404 11.8048 1.74404 11.7007C2.18655 11.7136 7.15835 11.7787 12.2733 10.243C12.5727 10.8156 12.846 11.4013 13.1063 11.987C12.9761 12.026 12.8329 12.0651 12.7028 12.1041C7.41865 13.8091 4.60738 18.4685 4.3731 18.859C2.7462 17.0499 1.74404 14.6421 1.74404 12.0131ZM12 22.256C9.6312 22.256 7.44469 21.449 5.71366 20.0954C5.89588 19.718 7.97827 15.7094 13.757 13.692C13.783 13.679 13.7961 13.679 13.8221 13.666C15.2668 17.4013 15.8525 20.5379 16.0087 21.436C14.7722 21.9696 13.4186 22.256 12 22.256ZM17.7137 20.4989C17.6096 19.8742 17.0629 16.8807 15.7223 13.1974C18.9371 12.6898 21.7484 13.5228 22.0998 13.6399C21.6573 16.4902 20.0174 18.9501 17.7137 20.4989Z" fill="#98A2B3"></path>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="facebook-icon">
+            <g clip-path="url(#clip0_1_308)">
+                <path d="M24 12C24 5.37258 18.6274 0 12 0C5.37258 0 0 5.37258 0 12C0 17.9895 4.3882 22.954 10.125 23.8542V15.4688H7.07812V12H10.125V9.35625C10.125 6.34875 11.9166 4.6875 14.6576 4.6875C15.9701 4.6875 17.3438 4.92188 17.3438 4.92188V7.875H15.8306C14.34 7.875 13.875 8.80008 13.875 9.75V12H17.2031L16.6711 15.4688H13.875V23.8542C19.6118 22.954 24 17.9895 24 12Z" fill="#98A2B3"></path>
+            </g>
+            <defs>
+                <clipPath id="clip0_1_308">
+                <rect width="24" height="24" fill="white"></rect>
+                </clipPath>
+            </defs>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="linkedin-icon">
+            <g clip-path="url(#clip0_1_305)">
+                <path d="M22.2234 0H1.77187C0.792187 0 0 0.773438 0 1.72969V22.2656C0 23.2219 0.792187 24 1.77187 24H22.2234C23.2031 24 24 23.2219 24 22.2703V1.72969C24 0.773438 23.2031 0 22.2234 0ZM7.12031 20.4516H3.55781V8.99531H7.12031V20.4516ZM5.33906 7.43438C4.19531 7.43438 3.27188 6.51094 3.27188 5.37187C3.27188 4.23281 4.19531 3.30937 5.33906 3.30937C6.47813 3.30937 7.40156 4.23281 7.40156 5.37187C7.40156 6.50625 6.47813 7.43438 5.33906 7.43438ZM20.4516 20.4516H16.8937V14.8828C16.8937 13.5563 16.8703 11.8453 15.0422 11.8453C13.1906 11.8453 12.9094 13.2938 12.9094 14.7891V20.4516H9.35625V8.99531H12.7687V10.5609H12.8156C13.2891 9.66094 14.4516 8.70938 16.1813 8.70938C19.7859 8.70938 20.4516 11.0813 20.4516 14.1656V20.4516V20.4516Z" fill="#98A2B3"></path>
+            </g>
+            <defs>
+                <clipPath id="clip0_1_305">
+                <rect width="24" height="24" fill="white"></rect>
+                </clipPath>
+            </defs>
+            </symbol>
+            <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" id="twitter-icon">
+            <path d="M7.55016 21.7502C16.6045 21.7502 21.5583 14.2469 21.5583 7.74211C21.5583 7.53117 21.5536 7.31554 21.5442 7.1046C22.5079 6.40771 23.3395 5.5445 24 4.55554C23.1025 4.95484 22.1496 5.21563 21.1739 5.32898C22.2013 4.71315 22.9705 3.74572 23.3391 2.60601C22.3726 3.1788 21.3156 3.58286 20.2134 3.80085C19.4708 3.01181 18.489 2.48936 17.4197 2.3143C16.3504 2.13923 15.2532 2.32129 14.2977 2.83234C13.3423 3.34339 12.5818 4.15495 12.1338 5.14156C11.6859 6.12816 11.5754 7.23486 11.8195 8.29054C9.86249 8.19233 7.94794 7.68395 6.19998 6.79834C4.45203 5.91274 2.90969 4.66968 1.67297 3.14976C1.0444 4.23349 0.852057 5.51589 1.13503 6.73634C1.418 7.95678 2.15506 9.02369 3.19641 9.72023C2.41463 9.69541 1.64998 9.48492 0.965625 9.10617V9.1671C0.964925 10.3044 1.3581 11.4068 2.07831 12.287C2.79852 13.1672 3.80132 13.7708 4.91625 13.9952C4.19206 14.1934 3.43198 14.2222 2.69484 14.0796C3.00945 15.0577 3.62157 15.9131 4.44577 16.5266C5.26997 17.14 6.26512 17.4808 7.29234 17.5015C5.54842 18.8714 3.39417 19.6144 1.17656 19.6109C0.783287 19.6103 0.390399 19.5861 0 19.5387C2.25286 20.984 4.87353 21.7516 7.55016 21.7502Z" fill="#98A2B3"></path>
+            </symbol>
+        </svg>
+        <!-- SVG References -->
+        <svg class="icon">
+            <use xlink:href="#close-icon"></use>
+        </svg>
+    </div>
+    <!-- <img src="assets/images/home-screen.jpg" style="position: absolute; width: 100%; left: 0; top: 0; opacity: 0.7; z-index: -1; max-height: max-content;" alt=""> -->
+    <header class="header">
+        <nav class="container d-flex align-items-center justify-content-between">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.png" alt="Company Logo" class="logo-img">
+            </a>
+
+            <div class="hamburger d-xl-none">
+                <svg class="icon">
+                    <use xlink:href="#menu-icon"></use>
+                </svg>
+            </div>
+
+            <div class="nav-menu">
+                <button class="close-menu d-xl-none">
+                    <svg class="icon">
+                        <use xlink:href="#close-icon"></use>
+                    </svg>
+                </button>
+                <ul class="nav-list d-xl-flex align-items-xl-center">
+                    <li>
+                        <a href="#">About <span><svg class="icon"><use xlink:href="#cookie-icon"></use></svg></span></a>
+                    </li>
+                    <li>
+                        <a href="#">math <span><svg class="icon"><use xlink:href="#cookie-icon"></use></svg></span></a>
+                    </li>
+                </ul>
+            
+                <div class="contact-info d-xl-flex align-items-xl-center">
+                    <a href="#">
+                        <img src="assets/images/call-us.png" alt="call">
+                    </a>
+                    <a href="#" class="trial-btn"><span><svg class="icon"><use xlink:href="#add"></use></svg></span>Book a FREE Trial</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="arrow-shape">
+                <svg xmlns="http://www.w3.org/2000/svg" width="334" height="192" viewBox="0 0 334 192" fill="none">
+                    <g class="move">
+                        <path d="M277.49 10.7906L268.08 32.7399L281.79 19.8361L333.2 21.0877L277.49 10.7906Z" fill="#002C44"/>
+                    <path d="M268.37 0.804184C268.37 0.804184 278.81 8.58096 277.39 11.0495L332.71 20.8374C332.7 20.8374 306.09 4.73141 268.37 0.804184Z" fill="#FF7B3A"/>
+                    <path d="M267.66 33.1628C267.23 33.8619 288.63 31.2812 288.63 31.2812L281.29 19.5772C281.29 19.5772 271.45 27.0432 267.66 33.1628Z" fill="#FBC949"/>
+                    <path d="M281.29 19.5772C281.29 19.5772 291.35 33.7843 285.72 42.0358L333.59 21.0186C333.59 21.0186 286.38 18.74 281.29 19.5772Z" fill="#F75E28"/>
+                    </g>
+                    <path class="line" d="M2 142.797C2.82 166.387 26.39 187.896 53.67 189.501C80.95 191.107 107.88 172.204 111.15 148.77C111.96 142.944 111.36 136.695 107.62 131.792C103.88 126.89 96.4 123.817 90.01 125.845C82.81 128.124 79.65 136.151 82.06 142.435C84.48 148.718 91.13 153.207 98.28 155.606C113.43 160.69 131.91 157.281 143.32 147.286C156.16 136.03 159.03 119.217 163.88 103.991C174.51 70.5708 192.45 18.8091 250.98 23.4009" stroke="#FBCD5F" stroke-width="3" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8"/>
+                    </svg>
+            </div>
+            <div class="container">
+                <div class="row row-cols-1 row-cols-lg-2">
+                    <div class="col hero-content">
+                        <h1>Making Kids Fall in Love with Math!</h1>
+                        <p class="discription">Book your FREE class with age group</p>
+                        <form action="#">
+                            <div class="booking-form d-flex flex-wrap">
+                                <div class="cstm-checkbox">
+                                    <input class="checkbox-input" type="radio" name="age" id="age3">
+                                    <label class="checkbox-label" for="age3">AGE - <span>3</span></label>
+                                </div>
+                                <div class="cstm-checkbox">
+                                    <input class="checkbox-input" type="radio" name="age" id="age4">
+                                    <label class="checkbox-label" for="age4">AGE - <span>4</span></label>
+                                </div>
+                                <div class="cstm-checkbox">
+                                    <input class="checkbox-input" type="radio" name="age" id="age5">
+                                    <label class="checkbox-label" for="age5">AGE - <span>5</span></label>
+                                </div>
+                                <div class="cstm-checkbox">
+                                    <input class="checkbox-input" type="radio" name="age" id="age6">
+                                    <label class="checkbox-label" for="age6">AGE - <span>6</span></label>
+                                </div>
+                                <div class="cstm-checkbox">
+                                    <input class="checkbox-input" type="radio" name="age" id="age7">
+                                    <label class="checkbox-label" for="age7">AGE - <span>7</span></label>
+                                </div>
+                                <div class="cstm-checkbox">
+                                    <input class="checkbox-input" type="radio" name="age" id="age8">
+                                    <label class="checkbox-label" for="age8">AGE - <span>8</span></label>
+                                </div>
+                             
+                            </div>
+                            <button class="submit-btn" type="submit">Book a free live class</button>
+
+                          
+                        </form>
+                        <div class="discount-text">
+                            <p> <b>₹0</b> for first class <span>100% Off</span></p>
+                            <span class="link-text">
+                                Booked a demo already? <a href="">Join now</a>
+                            </span>
+                        </div>
+                    
+                    </div>
+                    <div class="col ">
+                        <picture class="hero-img">
+                            <img src="assets/images/hero-img.png" alt="">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section">
+                <div class="container">
+                    <h2 class="section-title text-center">Adaptive learning path + best teachers = Math mastery </h2>
+                    <span class="sub-txt">The guaranteed formula to be a Math wizard                    </span>
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 row-cols-lg-3 g-4">
+                        <div class="col">
+                            <div class="service-card default">
+                                <div class="service-card-header">
+                                    <div class="service-icon">
+                                        <img src="assets/images/service-icon1.png" alt="service-icon">
+                                    </div>
+                                    <strong>Professional Curriculum Helps Parents Rest Easy</strong>
+                                </div>
+                                <ul class="service-list">
+                                    <li>
+                                        Systematic curriculum for kids ages 3-8
+                                    </li>
+                                    <li>
+                                        Interactive AI content fosters and maintains kids' interest in learning
+                                    </li>
+                                    <li>
+                                        Interactive AI content fosters and maintains kids' interest in learning
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="service-card yellow-card">
+                                <div class="service-card-header">
+                                    <div class="service-icon">
+                                        <img src="assets/images/service-icon2.png" alt="service-icon">
+                                    </div>
+                                    <strong>Professional Curriculum Helps Parents Rest Easy</strong>
+                                </div>
+                                <ul class="service-list">
+                                    <li>
+                                        Systematic curriculum for kids ages 3-8
+                                    </li>
+                                    <li>
+                                        Interactive AI content fosters and maintains kids' interest in learning
+                                    </li>
+                                    <li>
+                                        Interactive AI content fosters and maintains kids' interest in learning
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="service-card sky-card">
+                                <div class="service-card-header">
+                                    <div class="service-icon">
+                                        <img src="assets/images/service-icon3.png" alt="service-icon">
+                                    </div>
+                                    <strong>Professional Curriculum Helps Parents Rest Easy</strong>
+                                </div>
+                                <ul class="service-list">
+                                    <li>
+                                        Systematic curriculum for kids ages 3-8
+                                    </li>
+                                    <li>
+                                        Interactive AI content fosters and maintains kids' interest in learning
+                                    </li>
+                                    <li>
+                                        Interactive AI content fosters and maintains kids' interest in learning
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="service-placeholder-img">
+                        <img src="assets/images/service-img.png" alt="">
+                    </div>
+                </div>
+        </section>
+
+        <section class="pricing-section">
+            <div class="container">
+                <h2 class="section-title text-center">Cultivate thinking skills from all aspects</h2>
+                <span class="sub-txt">Our expert advisors can help you find the right workplace solution for you and your team</span>
+                <ul class="pricing-tabs d-flex justify-content-center" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                      <button class="" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">
+                        <span>S2</span>
+                        3-4 Years Old
+                      </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                      <button class="active" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">
+                        <span>S3</span>
+                        5 Years Old
+                      </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                      <button class="" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">
+                        <span>S4</span>
+                        6 Years Old
+                      </button>
+                    </li>
+                  
+                  </ul>
+                  <div class="price-content tab-content" id="pills-tabContent">
+                    <div class="tab-pane fade" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+                        <div class="row row-cols-1 row-cols-lg-2 align-items-center">
+                            <div class="col order-0 order-lg-1">
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/numbers-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Fluently compose and decompose numbers within 10 </span>
+                                        <span>Understand addition and subtraction within 10 </span>
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/geometry-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Recognize 2D and 3D shapes  </span>
+                                        <span>Identify defining attributes of shapes (edges, vertices, cross sections, nets, etc.)</span>
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/patterns-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Use analogical reasoning to solve Sudoku puzzles and understand the concept of cycles</span>
+                             
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/problem-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Learn tangram puzzles and practice creating shapes using tangram pieces 
+                                        </span>
+                                        <span>Measure by iterating length units  </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col order-1 order-lg-0">
+                                <picture class="pricing-tab-img">
+                                    <img src="assets/images/our-class-image.png" class="tab-img" alt="">
+                                </picture>
+                            </div>
+                           
+                          
+                        </div>
+                    </div>
+                    <div class="tab-pane fade show active" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+                        <div class="row row-cols-1 row-cols-lg-2 align-items-center">
+                            <div class="col order-0 order-lg-1">
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/numbers-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Fluently compose and decompose numbers within 10 </span>
+                                        <span>Understand addition and subtraction within 10 </span>
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/geometry-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Recognize 2D and 3D shapes  </span>
+                                        <span>Identify defining attributes of shapes (edges, vertices, cross sections, nets, etc.)</span>
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/patterns-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Use analogical reasoning to solve Sudoku puzzles and understand the concept of cycles</span>
+                             
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/problem-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Learn tangram puzzles and practice creating shapes using tangram pieces 
+                                        </span>
+                                        <span>Measure by iterating length units  </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col order-1 order-lg-0">
+                                <picture class="pricing-tab-img">
+                                    <img src="assets/images/our-class-image.png" class="tab-img" alt="">
+                                </picture>
+                            </div>
+                           
+                          
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+                        <div class="row row-cols-1 row-cols-lg-2 align-items-center">
+                            <div class="col order-0 order-lg-1">
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/numbers-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Fluently compose and decompose numbers within 10 </span>
+                                        <span>Understand addition and subtraction within 10 </span>
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/geometry-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Recognize 2D and 3D shapes  </span>
+                                        <span>Identify defining attributes of shapes (edges, vertices, cross sections, nets, etc.)</span>
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/patterns-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Use analogical reasoning to solve Sudoku puzzles and understand the concept of cycles</span>
+                             
+                                    </div>
+                                </div>
+                                <div class="pricing-card">
+                                    <div class="pricing-card-icon">
+                                        <img src="assets/images/problem-icon.png" alt="numbers-icon">
+                                    </div>
+                                    <div class="pricing-card-content">
+                                        <strong>Number Sense and Operations</strong>
+                                        <span>Learn tangram puzzles and practice creating shapes using tangram pieces 
+                                        </span>
+                                        <span>Measure by iterating length units  </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col order-1 order-lg-0">
+                                <picture class="pricing-tab-img">
+                                    <img src="assets/images/our-class-image.png" class="tab-img" alt="">
+                                </picture>
+                            </div>
+                           
+                          
+                        </div>
+                    </div>
+               
+                  </div>
+            </div>
+        </section>
+
+        <section class="testimoanl-section container">
+            <div class="testimoanl-wrapper">
+                <div class="testimoanl-title">
+                    <img src="assets/images/trophy.svg" alt="">
+                    <strong>creta class has industry-leading renewals of above 80%
+                    </strong>
+                </div>
+                <h3 class="text-center">Don’t just take our word for it</h3>
+                <div class="swiper review-slider">
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <div class="review-card">
+                          <img src="assets/images/lisa-review.png" alt="">
+                        </div>
+                      </div>
+                      <div class="swiper-slide">
+                        <div class="review-card">
+                            <img src="assets/images/jimmy-review.png" alt="">
+                          </div>
+                      </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+                <div class="top-right-shape">
+                    <img src="assets/images/trophy-blue.svg" alt="">
+                </div>
+                
+                <div class="bottom-left-shape">
+                <img src="assets/images/react-icon.svg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title text-center">FAQs</h2>
+                <span class="sub-txt text-center">Our expert advisors can help you find the right workplace solution for you and your team</span>
+                <div class="accordion accordion-flush" id="accordionFlushExample">
+                    <div class="accordion-item">
+                      <h3 class="" id="flush-headingOne">
+                        <button class="h4" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="true" aria-controls="flush-collapseOne">
+                            Where can I purchase courses?
+
+                            <svg class="icon">
+                                <use xlink:href="#down-arrow"></use>
+                            </svg>
+                        </button>
+                    </h3>
+                      <div id="flush-collapseOne" class="accordion-collapse collapse show" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">
+                            <strong>Here are three ways to purchase your courses:</strong>
+                            <ol>
+                                <li>Click the "Try it now" button above to purchase your Trial Lessons;</li>
+                                <li>Purchase courses on the official website;</li>
+                                <li>Download the "Creta Class" app and purchase your desired courses in the app.</li>
+                            </ol>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="" id="flush-headingtwo">
+                          <button class="h4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsetwo" aria-expanded="false" aria-controls="flush-collapsetwo">
+                              Where can I purchase courses?
+  
+                              <svg class="icon">
+                                  <use xlink:href="#down-arrow"></use>
+                              </svg>
+                          </button>
+                      </h3>
+                        <div id="flush-collapsetwo" class="accordion-collapse collapse" aria-labelledby="flush-headingtwo" data-bs-parent="#accordionFlushExample">
+                          <div class="accordion-body">
+                              <strong>Here are three ways to purchase your courses:</strong>
+                              <ol>
+                                  <li>Click the "Try it now" button above to purchase your Trial Lessons;</li>
+                                  <li>Purchase courses on the official website;</li>
+                                  <li>Download the "Creta Class" app and purchase your desired courses in the app.</li>
+                              </ol>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="accordion-item">
+                        <h3 class="" id="flush-headingthree">
+                          <button class="h4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsethree" aria-expanded="false" aria-controls="flush-collapsethree">
+                              Where can I purchase courses?
+  
+                              <svg class="icon">
+                                  <use xlink:href="#down-arrow"></use>
+                              </svg>
+                          </button>
+                      </h3>
+                        <div id="flush-collapsethree" class="accordion-collapse collapse" aria-labelledby="flush-headingthree" data-bs-parent="#accordionFlushExample">
+                          <div class="accordion-body">
+                              <strong>Here are three ways to purchase your courses:</strong>
+                              <ol>
+                                  <li>Click the "Try it now" button above to purchase your Trial Lessons;</li>
+                                  <li>Purchase courses on the official website;</li>
+                                  <li>Download the "Creta Class" app and purchase your desired courses in the app.</li>
+                              </ol>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="accordion-item">
+                        <h3 class="" id="flush-headingfour">
+                          <button class="h4 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsefour" aria-expanded="false" aria-controls="flush-collapsefour">
+                              Where can I purchase courses?
+  
+                              <svg class="icon">
+                                  <use xlink:href="#down-arrow"></use>
+                              </svg>
+                          </button>
+                      </h3>
+                        <div id="flush-collapsefour" class="accordion-collapse collapse" aria-labelledby="flush-headingfour" data-bs-parent="#accordionFlushExample">
+                          <div class="accordion-body">
+                              <strong>Here are three ways to purchase your courses:</strong>
+                              <ol>
+                                  <li>Click the "Try it now" button above to purchase your Trial Lessons;</li>
+                                  <li>Purchase courses on the official website;</li>
+                                  <li>Download the "Creta Class" app and purchase your desired courses in the app.</li>
+                              </ol>
+                          </div>
+                        </div>
+                      </div>
+                  </div>
+            </div>
+        </section>
+
+        <section class="blog-section container"> 
+                <h2 class="section-title text-center">Recent Blogs</h2>
+                <div class="row row-cols-1 row-cols-lg-2 g-4">
+                    <div class="col">
+                        <article>
+                            <a href="" class="blog-img">
+                                <img src="assets/images/blog1.jpg" alt="">
+                            </a>
+                            <div class="blog-content">
+                                <span class="date">November 16, 2014</span>
+                                <h3><a href="" class="blog-name">Three Pillars of User Delight</a></h3>
+                                <p class="blog-discription">Delight can be experienced viscerally, behaviourally, and reflectively. A great design is ...</p>
+                                <div class="category-tags">
+                                    <span class="tag">Research</span>
+                                    <span class="tag info">UI UX</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article>
+                            <a href="" class="blog-img">
+                                <img src="assets/images/blog2.jpg" alt="">
+                            </a>
+                            <div class="blog-content">
+                                <span class="date">November 16, 2014</span>
+                            <h3><a href="" class="blog-name">Three Pillars of User Delight</a></h3>
+                                <p class="blog-discription">Visual-design principles can be applied consistently throughout the process of creating a polished UX map...</p>
+                                <div class="category-tags">
+                                    <span class="tag">Research</span>
+                                    <span class="tag info">UI UX</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="single-blog">
+                            <a href=""  class="blog-img">
+                                <img src="assets/images/blog3.jpg" alt="">
+                            </a>
+                            <div class="blog-content">
+                                <span class="date">November 16, 2014</span>
+                            <h3><a href="" class="blog-name">Agile Development Projects and Usability   </a></h3>
+                                <p class="blog-discription">Visual-design principles can be applied consistently throughout the process of creating a polished UX map...</p>
+                                <div class="category-tags">
+                                    <span class="tag secondary">Programming</span>
+                                    <span class="tag">Research</span>
+                                    <span class="tag info">UI UX</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+        </section>
+
+        <div class="contact-form-section">
+                <div class="contact-form-wrapper">
+                    <strong class="contact-title">CONTACT US</strong>
+                    <span>Leave us a message</span>
+                    <div class="row g-4">
+                        <div class="col-lg-6 contact-form">
+                        
+                            <form action="#">
+                                <div class="form-group">
+                                   
+                                    <input type="text" name="fullname" class="" placeholder="">
+                                    <span class="floating-placeholder">First_Name Last_Name</span>
+                                  </div>
+                                <div class="form-group">
+                                  
+                                    <input type="email" name="email" class="" placeholder="">
+                                     <span class="floating-placeholder">name@example.com</span>
+                                  </div>
+                                  <div class="form-group">
+                                   
+                                    <textarea class="" placeholder="Your Message" rows="3"></textarea>
+
+                                  </div>
+                                  <button class="send-btn" type="submit">Send</button>
+                            </form>
+                        </div>
+                        <div class="col-lg-5 offset-lg-1">
+                            <div class="contact-details">
+                                <ul class="contact-list">
+                                    <li>
+                                        <p>Weekend UX <br>
+                                            B 37/3 Ground Floor Double <br> StoryRamesh Nagar , Near Raja Garden <br>Chowk.Delhi: 110015</p>
+                                    </li>
+                                    <li class="number">
+                                        <a href="">+91 9599272754</a>
+                                    </li>
+                                    <li class="email">
+                                        <a href="">hello@info.com.ng</a>
+                                    </li>
+                                </ul>
+
+                                <ul class="social-list">
+                                    <li>
+                                        <a href="">
+                                            <svg class="icon">
+                                                <use xlink:href="#youtube"></use>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="">
+                                            <svg class="icon">
+                                                <use xlink:href="#instagram"></use>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="">
+                                            <svg class="icon">
+                                                <use xlink:href="#facebook"></use>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="">
+                                            <svg class="icon">
+                                                <use xlink:href="#twitter"></use>
+                                            </svg>
+                                        </a>
+                                    </li>
+                                </ul>
+
+                                <div class="map">
+                                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d238133.18800756568!2d72.65747410425243!3d21.159120355995483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe4558290938b042!2sSurat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1746753541825!5m2!1sen!2sin"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+    <footer class="">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-lg-6 justify-content-between">
+                <div class="col-lg-3">
+                    <div class="footer-about">
+                        <a href="#" class="footer-logo">
+                            <img src="assets/images/logo.png" alt="">
+                        </a>
+                        <span>Top learning experiences that create more talent in the world.</span>
+                    </div>
+                </div>
+                <div class="col footer-links">
+                    <strong>Product</strong>
+                    <ul>
+                        <li><a href="">Overview</a></li>
+                        <li><a href="">Features</a></li>
+                        <li><a href="">Solutions</a></li>
+                        <li><a href="">Tutorials</a></li>
+                        <li><a href="">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col footer-links">
+                    <strong>Product</strong>
+                    <ul>
+                        <li><a href="">Overview</a></li>
+                        <li><a href="">Features</a></li>
+                        <li><a href="">Solutions</a></li>
+                        <li><a href="">Tutorials</a></li>
+                        <li><a href="">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col footer-links">
+                    <strong>Product</strong>
+                    <ul>
+                        <li><a href="">Overview</a></li>
+                        <li><a href="">Features</a></li>
+                        <li><a href="">Solutions</a></li>
+                        <li><a href="">Tutorials</a></li>
+                        <li><a href="">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="col footer-links">
+                    <strong>Product</strong>
+                    <ul>
+                        <li><a href="">Overview</a></li>
+                        <li><a href="">Features</a></li>
+                        <li><a href="">Solutions</a></li>
+                        <li><a href="">Tutorials</a></li>
+                        <li><a href="">Pricing</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <span>© 2022 Ed-Circle. All rights reserved.</span>
+                <ul class="footer-icon-list">
+                    <li>
+                        <a href="">
+                            <svg class="icon">
+                                <use xlink:href="#twitter-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <svg class="icon">
+                                <use xlink:href="#linkedin-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <svg class="icon">
+                                <use xlink:href="#facebook-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <svg class="icon">
+                                <use xlink:href="#github-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="">
+                            <svg class="icon">
+                                <use xlink:href="#dribble-icon"></use>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
